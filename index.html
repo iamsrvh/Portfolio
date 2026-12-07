@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Your Name – Portfolio</title>
+<title>Sarvesh Kumar Mahato – Software Development Engineer</title>
+<meta name="description" content="Portfolio of Sarvesh Kumar Mahato — Software Development Engineer and Computer Science graduate specializing in MERN, Java, SQL, Three.js, and enterprise cloud infrastructure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -16,9 +17,9 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 "Instrument Sans",system-ui,sans-serif;min-height:100vh;transition:background .4s,color .4s;overflow-x:hidden}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:.5rem;align-items:center;justify-content:space-between;padding:.8rem clamp(1rem,4vw,3rem);background:var(--surface);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.logo{font:800 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+.logo{font:800 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
 nav{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
-nav a{color:var(--muted);text-decoration:none;padding:.4rem .8rem;border-radius:99px;font-weight:500;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;padding:.4rem .8rem;border-radius:99px;font-weight:500;white-space:nowrap;transition:color .2s,background .2s}
 nav a:hover{color:var(--ink)}
 nav a.on{background:var(--accent);color:var(--bg)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
@@ -27,29 +28,32 @@ main{position:relative;z-index:2;max-width:1060px;margin:0 auto;padding:clamp(1.
 .view{display:none}.view.on{display:block;animation:in .5s ease both}
 @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;margin:0}
-h1{font-size:clamp(2.8rem,9vw,6.4rem);font-weight:800;letter-spacing:-.03em}
+h1{font-size:clamp(2.6rem,8vw,5.6rem);font-weight:800;letter-spacing:-.03em}
 h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;margin-bottom:1.5rem;letter-spacing:-.02em}
 h3{font-size:1.25rem;font-weight:700}
-.hero{min-height:62vh;display:flex;flex-direction:column;justify-content:center;gap:1.2rem;max-width:44rem}
-.hero p{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:0}
-.btns{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.hero{min-height:64vh;display:flex;flex-direction:column;justify-content:center;gap:1.2rem;max-width:48rem}
+.hero p{font-size:1.18rem;color:var(--muted);max-width:42rem;margin:0}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.4rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}
 .btn.p{background:var(--ink);color:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;perspective:900px}
-.card{background:var(--surface);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:1.4rem;transition:transform .15s ease-out;transform-style:preserve-3d;will-change:transform}
-.card p{color:var(--muted);margin:.5rem 0 0}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
-.tags span{font-size:.8rem;border:1px solid var(--line);padding:.15rem .6rem;border-radius:99px;color:var(--muted)}
-.card a.lnk{display:inline-block;margin-top:.9rem;color:var(--accent);font-weight:600}
-.tl{border-left:2px solid var(--line);margin-left:.4rem;padding-left:1.6rem;display:grid;gap:1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem;perspective:900px}
+.card{background:var(--surface);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:1.4rem;transition:transform .15s ease-out;transform-style:preserve-3d;will-change:transform;display:flex;flex-direction:column;justify-content:space-between}
+.card p{color:var(--muted);margin:.55rem 0 0;font-size:.96rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.tags span{font-size:.8rem;border:1px solid var(--line);padding:.18rem .65rem;border-radius:99px;color:var(--muted)}
+.card a.lnk{display:inline-block;margin-top:1rem;color:var(--accent);font-weight:600;text-decoration:none}
+.card a.lnk:hover{text-decoration:underline}
+.tl{border-left:2px solid var(--line);margin-left:.4rem;padding-left:1.6rem;display:grid;gap:1.8rem}
 .tl .it{position:relative}
-.tl .it::before{content:"";position:absolute;left:-2.15rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--warm)}
-.tl .when{color:var(--warm);font-weight:600;font-size:.9rem}
-.bar{height:8px;border-radius:9px;background:var(--line);margin-top:.5rem;overflow:hidden}
+.tl .it::before{content:"";position:absolute;left:-2.15rem;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--warm)}
+.tl .when{color:var(--warm);font-weight:600;font-size:.9rem;margin-bottom:.2rem}
+.tl ul{margin:.45rem 0 0;padding-left:1.1rem;color:var(--muted);display:grid;gap:.35rem;font-size:.96rem}
+.bar{height:8px;border-radius:9px;background:var(--line);margin-top:.6rem;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--warm));border-radius:9px}
 .sk{display:flex;justify-content:space-between;font-weight:600}
-.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:2rem}
-.big .card b{display:block;font:800 2.4rem "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-bottom:2rem}
+.big .card b{display:block;font:800 2.3rem "Bricolage Grotesque",sans-serif;color:var(--accent)}
 .note{margin-top:2.5rem;color:var(--muted);font-size:.9rem}
 @media (prefers-reduced-motion:reduce){.view.on{animation:none}.card{transition:none}}
 </style>
@@ -57,9 +61,9 @@ h3{font-size:1.25rem;font-weight:700}
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
 <header>
-  <a class="logo" href="#home">YN.</a>
+  <a class="logo" href="#home">SM.</a>
   <nav id="nav" aria-label="Pages"></nav>
-  <button id="theme" aria-label="Switch light or dark mode">☾</button>
+  <button id="theme" aria-label="Switch light or dark mode">☀</button>
 </header>
 <main>
   <section class="view" id="home"></section>
@@ -72,52 +76,149 @@ h3{font-size:1.25rem;font-weight:700}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-/* ===== EDIT YOUR DETAILS HERE ===== */
+/* ===== PORTFOLIO CONFIGURATION ===== */
 const ME = {
-  name: "Your Name",
-  role: "Full-stack developer",
-  tagline: "I build fast, clear web products and care about the details people notice.",
-  email: "you@example.com",
-  location: "Bengaluru, India",
-  bio: "Write two or three sentences about who you are, what you work on and what you want to do next.",
-  stats: [["3+","years of experience"],["12","projects shipped"],["5","awards"]],
-  experience: [
-    {when:"2024 – Present", title:"Software Engineer, Company Name", text:"What you built, who it helped and the result."},
-    {when:"2022 – 2024", title:"Junior Developer, Company Name", text:"Your main responsibilities and a measurable result."}
+  name: "Sarvesh Kumar Mahato",
+  role: "Software Development Engineer",
+  tagline: "Computer Science graduate combining strong foundations in Java, SQL, and modern JavaScript frameworks with hands-on experience engineering scalable web applications, SaaS platforms, and reliable enterprise infrastructure.",
+  email: "sarveshkrmahato26@gmail.com",
+  phone: "+91 78700 84253",
+  location: "Bengaluru, Karnataka",
+  bio: "Versatile Software Development Engineer and Computer Science graduate combining strong foundations in Java, SQL, and modern JavaScript frameworks with hands-on experience engineering scalable web applications and SaaS platforms. Proven track record of optimizing frontend architectures, integrating robust RESTful APIs using the MERN stack, configuring cross-platform secure identity controls, and managing reliable enterprise infrastructure.",
+  stats: [
+    ["40%", "faster frontend load times"],
+    ["MERN + SQL", "scalable full-stack SaaS"],
+    ["8.0 CGPA", "B.Tech CSE · ITER, SOA"]
   ],
-  education: [{when:"2018 – 2022", title:"B.E. Computer Science, University Name", text:"Grade, thesis or focus area."}],
-  skills: [["JavaScript",90],["React",85],["Node.js",80],["Python",75],["SQL",70],["Three.js",60]],
-  tools: ["Git","Docker","Figma","AWS","Linux","REST","TypeScript"],
+  experience: [
+    {
+      when: "April 2026 – Present · Bengaluru, India",
+      title: "Software Developer · Orion Facility Management Services",
+      bullets: [
+        "Frontend Engineering & Performance: Led frontend architecture and UI design, building responsive custom components that drove a 40% improvement in load times and enhanced overall visual architecture across mobile and desktop interfaces.",
+        "Full-Stack MERN Integration: Leveraged MongoDB, Express.js, React, and Node.js to engineer and integrate robust RESTful APIs, ensuring seamless real-time data synchronization between client and server.",
+        "Agile Delivery: Executed intuitive, user-centric feature deployments on strict timelines, receiving exemplary feedback from project leadership and end-users."
+      ]
+    },
+    {
+      when: "November 2025 – March 2026 · Remote",
+      title: "Operations Executive · Startek / Aegis",
+      bullets: [
+        "Workflow Optimization: Managed and streamlined daily operational workflows, collaborating with cross-functional teams to troubleshoot bottlenecks, minimize downtime, and ensure strict adherence to project KPIs.",
+        "Data-Driven Reporting: Maintained structured operational data and generated analytics reports to drive continuous process improvements and support executive decision-making."
+      ]
+    }
+  ],
+  education: [
+    {
+      when: "2020 – 2024",
+      title: "B.Tech in Computer Science & Engineering · ITER, SOA University, Bhubaneswar",
+      text: "CGPA: 8.0"
+    },
+    {
+      when: "2020",
+      title: "Higher Secondary (12th Grade) · DAV Public School, Koyla Nagar",
+      text: "Score: 82.3%"
+    },
+    {
+      when: "2018",
+      title: "Secondary (10th Grade) · DAV Public School, Koyla Nagar",
+      text: "Score: 93.0%"
+    }
+  ],
+  skills: [
+    ["Java & SQL", 90],
+    ["JavaScript (ES6+) & TypeScript", 90],
+    ["React.js, Node.js & Express.js", 88],
+    ["MongoDB & MySQL", 85],
+    ["Python, C#, HTML5 & CSS3", 82],
+    ["Three.js & GSAP", 80]
+  ],
+  skillGroups: [
+    {
+      category: "Languages",
+      items: ["Java", "JavaScript (ES6+)", "TypeScript", "C#", "Python", "SQL", "HTML5", "CSS3"]
+    },
+    {
+      category: "Frameworks & Libraries",
+      items: ["React.js", "Node.js", "Express.js", "Three.js", "GSAP"]
+    },
+    {
+      category: "Enterprise IT & Identity",
+      items: ["Active Directory (AD)", "Azure AD / Entra ID", "Identity & Access Management (IAM)", "Single Sign-On (SSO)"]
+    },
+    {
+      category: "Cloud & Infrastructure",
+      items: ["Microsoft 365 Admin (SharePoint, Exchange, Teams)", "DNS", "DHCP", "Enterprise Troubleshooting (Windows & macOS)"]
+    },
+    {
+      category: "Databases & Developer Tools",
+      items: ["MongoDB", "MySQL", "Git", "GitHub", "Unity", "VS Code", "Postman"]
+    }
+  ],
   projects: [
-    {name:"Project One", text:"One line on the problem it solves and your role.", tags:["React","Node.js"], url:"#"},
-    {name:"Project Two", text:"One line on the problem it solves and your role.", tags:["Python","SQL"], url:"#"},
-    {name:"Project Three", text:"One line on the problem it solves and your role.", tags:["Three.js"], url:"#"}
+    {
+      name: "Vision Forge — AI-Powered Image Transformation SaaS",
+      text: "Engineered a secure full-stack SaaS platform using Clerk auth with automated MongoDB webhooks, a server-side credit consumption engine integrated with Stripe payment gateways, and admin/analytics dashboards for processing metrics and community showcase.",
+      tags: ["React.js", "Node.js", "MongoDB", "Clerk", "Stripe", "Cloudinary"],
+      url: "https://vision-forge-mu.vercel.app"
+    },
+    {
+      name: "Bonzoas — Full-Stack E-Commerce Platform",
+      text: "Developed a full-stack online clothing store utilizing React.js for the responsive frontend, Node.js/Express.js for backend services, and a relational MySQL database for inventory, authentication, and order management.",
+      tags: ["React.js", "Node.js", "Express.js", "MySQL", "REST API"],
+      url: "https://github.com/iamsrvh"
+    },
+    {
+      name: "Interactive Personal Portfolio Website",
+      text: "Created a dynamic personal portfolio application using HTML5, CSS3, JavaScript, Three.js, and custom GSAP animations to highlight technical engineering projects, deployed globally via Vercel and GitHub.",
+      tags: ["HTML5", "CSS3", "JavaScript", "Three.js", "GSAP"],
+      url: "https://iamsrvh.vercel.app"
+    }
   ],
   accomplishments: [
-    {when:"2025", title:"Award or recognition name", text:"Who gave it and why you earned it."},
-    {when:"2024", title:"Certification name", text:"Issuer and what it covers."},
-    {when:"2023", title:"Hackathon or competition result", text:"Your placement and what your team built."}
+    {
+      when: "Certification",
+      title: "IBM Cloud Core",
+      text: "Cloud Fundamentals & Deployment Architecture."
+    },
+    {
+      when: "Certification",
+      title: "Tata Data Visualization",
+      text: "Data Analysis & Visualization Modeling."
+    }
   ],
-  links: [["LinkedIn","https://linkedin.com/in/yourname"],["GitHub","https://github.com/yourname"],["X / Twitter","https://x.com/yourname"],["Instagram","https://instagram.com/yourname"],["YouTube","https://youtube.com/@yourname"],["Email","mailto:you@example.com"]]
+  links: [
+    ["LinkedIn", "https://linkedin.com/in/sarveshkrmahato"],
+    ["GitHub", "https://github.com/iamsrvh"],
+    ["Vision Forge (Live SaaS)", "https://vision-forge-mu.vercel.app"],
+    ["Email", "mailto:sarveshkrmahato26@gmail.com"],
+    ["Phone", "tel:+917870084253"]
+  ]
 };
-/* ================================== */
+/* =================================== */
 
 const $=s=>document.querySelector(s);
-const pages=[["home","Home"],["about","About"],["skills","Skills"],["projects","Projects"],["accomplishments","Accomplishments"],["links","Links"]];
+const pages=[["home","Home"],["about","About"],["skills","Skills"],["projects","Projects"],["accomplishments","Certifications"],["links","Contact"]];
 $("#nav").innerHTML=pages.map(p=>`<a href="#${p[0]}" data-p="${p[0]}">${p[1]}</a>`).join("");
-const tl=a=>`<div class="tl">${a.map(x=>`<div class="it"><div class="when">${x.when}</div><h3>${x.title}</h3><p style="margin:.3rem 0 0;color:var(--muted)">${x.text}</p></div>`).join("")}</div>`;
+const tl=a=>`<div class="tl">${a.map(x=>`<div class="it"><div class="when">${x.when}</div><h3>${x.title}</h3>${x.bullets?`<ul>${x.bullets.map(b=>`<li>${b}</li>`).join("")}</ul>`:`<p style="margin:.35rem 0 0;color:var(--muted)">${x.text}</p>`}</div>`).join("")}</div>`;
 
 $("#home").innerHTML=`<div class="hero"><h1>${ME.name}</h1><p><b style="color:var(--ink)">${ME.role}.</b> ${ME.tagline}</p>
 <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#links">Get in touch</a></div></div>`;
+
 $("#about").innerHTML=`<h2>About me</h2><div class="big">${ME.stats.map(s=>`<div class="card"><b>${s[0]}</b>${s[1]}</div>`).join("")}</div>
-<p style="max-width:42rem;font-size:1.1rem">${ME.bio}</p><p style="color:var(--muted)">Based in ${ME.location} · <a href="mailto:${ME.email}" style="color:var(--accent)">${ME.email}</a></p>
-<h2 style="margin-top:3rem">Experience</h2>${tl(ME.experience)}<h2 style="margin-top:3rem">Education</h2>${tl(ME.education)}`;
-$("#skills").innerHTML=`<h2>Skills</h2><div class="grid">${ME.skills.map(s=>`<div class="card"><div class="sk"><span>${s[0]}</span><span>${s[1]}%</span></div><div class="bar"><i style="width:${s[1]}%"></i></div></div>`).join("")}</div>
-<h3 style="margin:2.5rem 0 .8rem">Tools I use</h3><div class="tags" style="margin:0">${ME.tools.map(t=>`<span style="font-size:.95rem;padding:.3rem .9rem">${t}</span>`).join("")}</div>`;
-$("#projects").innerHTML=`<h2>Projects</h2><div class="grid">${ME.projects.map(p=>`<div class="card"><h3>${p.name}</h3><p>${p.text}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div><a class="lnk" href="${p.url}" target="_blank" rel="noopener">View project</a></div>`).join("")}</div>`;
-$("#accomplishments").innerHTML=`<h2>Accomplishments</h2>${tl(ME.accomplishments)}`;
-$("#links").innerHTML=`<h2>Find me online</h2><div class="grid">${ME.links.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="${l[1]}" target="_blank" rel="noopener"><h3>${l[0]}</h3><p>${l[1].replace(/^https?:\/\/|^mailto:/,"")}</p></a>`).join("")}</div>
-<p class="note">Replace the sample details at the top of the page’s script with your own.</p>`;
+<p style="max-width:46rem;font-size:1.08rem">${ME.bio}</p><p style="color:var(--muted)">${ME.location} · <a href="mailto:${ME.email}" style="color:var(--accent)">${ME.email}</a> · <a href="tel:+917870084253" style="color:var(--accent)">${ME.phone}</a></p>
+<h2 style="margin-top:3rem">Professional Experience</h2>${tl(ME.experience)}<h2 style="margin-top:3rem">Education</h2>${tl(ME.education)}`;
+
+$("#skills").innerHTML=`<h2>Core Skills</h2><div class="grid">${ME.skills.map(s=>`<div class="card"><div><div class="sk"><span>${s[0]}</span><span>${s[1]}%</span></div><div class="bar"><i style="width:${s[1]}%"></i></div></div></div>`).join("")}</div>
+<div class="grid" style="margin-top:1.5rem">${ME.skillGroups.map(g=>`<div class="card"><div><h3>${g.category}</h3><div class="tags">${g.items.map(t=>`<span>${t}</span>`).join("")}</div></div></div>`).join("")}</div>`;
+
+$("#projects").innerHTML=`<h2>Technical Projects</h2><div class="grid">${ME.projects.map(p=>`<div class="card"><div><h3>${p.name}</h3><p>${p.text}</p></div><div><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div><a class="lnk" href="${p.url}" target="_blank" rel="noopener">View project →</a></div></div>`).join("")}</div>`;
+
+$("#accomplishments").innerHTML=`<h2>Certifications</h2>${tl(ME.accomplishments)}`;
+
+$("#links").innerHTML=`<h2>Get in touch</h2><div class="grid">${ME.links.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="${l[1]}" target="_blank" rel="noopener"><h3>${l[0]}</h3><p>${l[1].replace(/^https?:\/\/|^mailto:|^tel:/,"")}</p></a>`).join("")}</div>
+<p class="note">© 2026 ${ME.name} · Bengaluru, Karnataka</p>`;
 
 /* routing on plain hash */
 function route(){
